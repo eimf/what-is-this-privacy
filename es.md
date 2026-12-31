@@ -29,7 +29,7 @@ La app solicita acceso a su fototeca solo cuando un padre o madre elige "Elegir 
 
 ## Privacidad de los niños (COPPA, GDPR-K)
 
-La app está diseñada para niños de 5 años o menos y está pensada para la categoría Niños de la App Store. Como la app no recopila información personal de nadie, incluidos los niños, no hay nada que divulgar, vender ni para lo cual pedir el consentimiento de un padre o madre según la Ley de Protección de la Privacidad en Línea de los Niños de EE. UU. (COPPA) o las disposiciones sobre menores del Reglamento General de Protección de Datos de la UE (GDPR-K). El área para padres está protegida con un control de mantener presionado, para que sea menos probable que un niño la abra por accidente.
+La app está diseñada para niños de 5 años o menos y está pensada para la categoría Niños de la App Store. Como la app no recopila información personal de nadie, incluidos los niños, no hay nada que divulgar, vender ni para lo cual pedir el consentimiento de un padre o madre según la Ley de Protección de la Privacidad en Línea de los Niños de EE. UU. (COPPA) o las disposiciones sobre menores del Reglamento General de Protección de Datos de la UE (GDPR-K). El área para padres está protegida con un control parental (una pregunta de multiplicación), para que un niño pequeño no pueda abrirla.
 
 ## Terceros
 

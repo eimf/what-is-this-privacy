@@ -29,7 +29,7 @@ The app asks for access to your photo library only when a parent chooses "Choose
 
 ## Children's privacy (COPPA, GDPR-K)
 
-The app is designed for children aged 5 and under and is intended for the App Store Kids category. Because the app collects no personal information from anyone, including children, there is nothing to disclose, sell, or ask a parent to consent to under the U.S. Children's Online Privacy Protection Act (COPPA) or the children's provisions of the EU General Data Protection Regulation (GDPR-K). The Parents area is behind a press-and-hold control so that a child is less likely to open it by accident.
+The app is designed for children aged 5 and under and is intended for the App Store Kids category. Because the app collects no personal information from anyone, including children, there is nothing to disclose, sell, or ask a parent to consent to under the U.S. Children's Online Privacy Protection Act (COPPA) or the children's provisions of the EU General Data Protection Regulation (GDPR-K). The Parents area is behind a parental gate (a multiplication question) so that a young child cannot open it.
 
 ## Third parties
 

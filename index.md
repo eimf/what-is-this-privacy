@@ -45,4 +45,4 @@ If the app changes in a way that affects privacy, we will update this policy and
 
 ## Contact
 
-Questions about this policy: support@jot.rocks
+Questions about this policy: [support@jot.rocks](mailto:support@jot.rocks?subject=%5BWhat%20Is%20This%5D%20App%20support)
